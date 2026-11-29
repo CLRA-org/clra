@@ -1,18 +1,12 @@
 {
-  "last_sync": "2026-11-28T22:22:30.861Z",
-  "total_tools": 2,
+  "last_sync": "2026-11-29T15:03:58.342Z",
+  "total_tools": 1,
   "domains": [
     {
       "domain": "clib.cc.cd",
       "cache_file": "clib_cc_cd_clra_manifest.json",
       "tool_name": "Classroom Liberator",
       "version": "B11"
-    },
-    {
-      "domain": "scltk.maxlhy0424.is-a.dev",
-      "cache_file": "scltk_maxlhy0424_is_a_dev_clra_manifest.json",
-      "tool_name": "SCLTK",
-      "version": "7.2.2"
     }
   ],
   "version": "1.0.0"
