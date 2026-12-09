@@ -1,18 +1,12 @@
 {
-  "last_sync": "2026-12-08T19:23:55.955Z",
-  "total_tools": 2,
+  "last_sync": "2026-12-09T04:36:44.225Z",
+  "total_tools": 1,
   "domains": [
     {
       "domain": "clib.cc.cd",
       "cache_file": "clib_cc_cd_clra_manifest.json",
       "tool_name": "Classroom Liberator",
       "version": "B11"
-    },
-    {
-      "domain": "*.jfglss.cn",
-      "cache_file": "__jfglss_cn_jfkl_manifest.json",
-      "tool_name": "机房管理杀手",
-      "version": "0.21 beta4"
     }
   ],
   "version": "1.0.0"
